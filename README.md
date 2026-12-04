@@ -11,8 +11,8 @@ The setup script has been tested and will checkout, compile and run the NAARC (N
 On ARCHER2
 ```
 git clone git@github.com:NOC-MSM/NAARC_GSR36_AGRIF.git
-./NAARC_GSR36_AGRIF/scripts/setup/NAARC_setup -p $PWD/NAARC_RUNS -r $PWD/NAARC_GSR36_AGRIF -n 4.2.2 -x 2 -m archer2 -a mpich -c gnu
-cd NAARC_RUNS/nemo/cfgs/NAARC//
+./NAARC_GSR36_AGRIF/scripts/setup/NAARC_setup -p $PWD/AGRIF_RUNS -r $PWD/NAARC_GSR36_AGRIF -n 4.2.2 -x 2 -m archer2 -a mpich -c gnu
+cd AGRIF_RUNS/nemo/cfgs/NAARC//
 cp -rP EXPREF EXP_MYRUN
 cd EXP_MYRUN
 ln -s ../INPUTS/domain_cfg_zps_agrif.nc domain_cfg.nc
